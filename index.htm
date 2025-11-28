@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartQ Login</title>
+
+    <!-- Google Font: Gabarito -->
+    <link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= LOGIN PAGE ================= -->
+    <div id="loginPage" class="page active">
+
+        <div class="login-box">
+
+            <h1 class="logo-title">Smart<span class="Q">Q</span></h1>
+            <p class="subtitle">Login</p>
+
+            <!-- Social Login -->
+            <div class="social-row">
+                <a id="googleBtn" class="social-btn">
+                    <img src="https://www.gstatic.com/images/branding/product/1x/gsa_64dp.png" class="icon">
+                </a>
+
+                <p class="atau">Atau</p>
+
+                <a id="facebookBtn" class="social-btn">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Facebook_Logo_%282019%29.png" class="icon">
+                </a>
+            </div>
+
+            <div class="section-label">Lanjutkan</div>
+
+            <!-- Input -->
+            <label>Nama Pengguna</label>
+            <input type="text" placeholder="Nama anda">
+
+            <label>Password</label>
+            <input type="password" placeholder="Password anda">
+
+            <!-- Login Button -->
+            <button id="loginBtn" class="login-btn">LOGIN</button>
+
+        </div>
+    </div>
+
+    <!-- ================= ROLE PAGE ================= -->
+    <div id="rolePage" class="page">
+
+        <h2 class="role-title">Login Sebagai</h2>
+
+        <div id="usahaBtn" class="role-card blue">
+            <div class="role-left">
+                <p class="role-header">Pelaku Usaha</p>
+                <img src="https://cdn-icons-png.flaticon.com/512/809/809957.png" class="role-icon">
+            </div>
+
+            <p class="role-text">Mengatur antrian dengan rapi dan teratur</p>
+        </div>
+
+        <p class="atau-center">Atau</p>
+
+        <div id="pelangganBtn" class="role-card pink">
+            <div class="role-left">
+                <p class="role-header">Pelanggan</p>
+                <img src="https://cdn-icons-png.flaticon.com/512/847/847969.png" class="role-icon">
+            </div>
+
+            <p class="role-text">Atur jadwal antrimu manfaatkan luang waktumu</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
